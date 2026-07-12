@@ -1,6 +1,6 @@
 # Build Estora Full Stack Real Estate App for iOS & Android
 
-![Estora Banner](./assets/images/thumbnail2.jpg)
+![Estora Banner](./assets/images/thumbnail.png)
 
 ***
 
